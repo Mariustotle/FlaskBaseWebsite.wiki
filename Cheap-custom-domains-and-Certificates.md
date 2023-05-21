@@ -10,4 +10,4 @@ If you want to test something with external users you will need a custom domain 
 
 **Now about the certificates:**
 * The ACME Cert Providers (LetsEncrypt, ZeroSSL, etc) give you free certs but they only last 3 months i.e. you need to renew them almost every 2 months
-* The process is supported by Namecheap so it is low effort when using a tool like [Certifytheweb](https://certifytheweb.com/)
+* The process is supported by Namecheap so it is low effort when using a tool like [Certifytheweb](https://github.com/Mariustotle/FlaskBaseWebsite/wiki/Certificate-Automation)
